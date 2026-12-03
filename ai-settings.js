@@ -514,6 +514,6 @@
 
   const css = document.createElement("link");
   css.rel = "stylesheet";
-  css.href = "ai-settings.css?v=202611241259";
+  css.href = "ai-settings.css?v=202612031447";
   document.head.appendChild(css);
 })();
