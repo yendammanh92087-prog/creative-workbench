@@ -22,3 +22,4 @@ nav:not(.searching) .catalog-group:not(:has(.catalog-heading.active)) .catalog-s
 #status{position:fixed;right:24px;bottom:20px;z-index:40;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:12px;color:var(--muted);opacity:0;transition:opacity .3s;pointer-events:none}#status.show{opacity:1}
 @media(max-width:760px){.wf-tabs{overflow-x:auto}.wf-tab{white-space:nowrap;padding:10px 10px}.wf-steps{flex-wrap:wrap;gap:6px}}
 .tw-pos{margin:14px 0 18px;font-size:13px}
+.pi-explain p{margin:0 0 10px}.pi-chat{max-height:380px;overflow-y:auto;border:1px solid var(--line);border-radius:10px;padding:14px;margin:14px 0}.pi-msg{max-width:82%;padding:9px 13px;border-radius:10px;margin:0 0 10px;line-height:1.7;font-size:14px;white-space:pre-wrap}.pi-msg.ai{background:var(--light);border-top-left-radius:2px}.pi-msg.me{background:var(--green);color:var(--bg);margin-left:auto;border-top-right-radius:2px}.pi-wait{opacity:.6}

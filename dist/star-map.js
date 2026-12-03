@@ -1,9 +1,9 @@
 /* Actual navigation shell. Graph links express navigation, not causal claims. */
 (()=>{
-const css=document.createElement('link');css.rel='stylesheet';css.href='star-map.css?v=202611241259';document.head.appendChild(css);
+const css=document.createElement('link');css.rel='stylesheet';css.href='star-map.css?v=202612031447';document.head.appendChild(css);
 try{if(localStorage.getItem('workbench-theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}
 const groups=[
- {p:'position',title:'第一部分　定位',color:'#c86955',items:[['人设定位','persona-module'],['商业定位','offering'],['内容定位','contentAudience']]},
+ {p:'position',title:'第一部分　定位',color:'#c86955',items:[['定位访谈','persona-interview']]},
  {p:'topic',title:'第二部分　选题',color:'#75a17e',items:[['帮我找选题','topic-flow'],['已有选题，帮我判断','topic-existing']]},
  {p:'writing',title:'第三部分　文案',color:'#5999c7',items:[['帮我一起写','wf-new'],['我已有稿，帮我审改','wf-existing'],['我的已保存结果','wf-list']]},
  {p:'shoot',title:'第四部分　准备拍摄',color:'#d7ae57',items:[['Vlog 分镜表','',null,'配音 Vlog'],['口播拍摄清单','',null,'口播']]},
